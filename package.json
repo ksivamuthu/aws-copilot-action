@@ -1,5 +1,5 @@
 {
-  "name": "aws-copilot-github-action",
+  "name": "aws-copilot-action",
   "version": "0.0.8",
   "private": true,
   "description": "AWS Copilot Github Action",
@@ -15,7 +15,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ksivamuthu/aws-copilot-github-actions.git"
+    "url": "git+https://github.com/ksivamuthu/aws-copilot-action.git"
   },
   "keywords": [
     "actions",
