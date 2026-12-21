@@ -1,4 +1,4 @@
-name: "AWS Copilot"
+name: "AWS Copilot GitHub Action"
 description: "AWS Copilot GitHub Action"
 author: "ksivamuthu"
 inputs:
